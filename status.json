@@ -4,16 +4,16 @@
    "ok": true,
    "status": 200,
    "error": null,
-   "ms": 746,
+   "ms": 744,
    "since": "2026-11-21T15:36:17.395Z"
   },
   "remote": {
    "ok": true,
    "status": 403,
    "error": null,
-   "ms": 109,
+   "ms": 68,
    "since": "2026-11-06T15:04:49.880Z"
   }
  },
- "updated": "2026-12-05T21:34:57.646Z"
+ "updated": "2026-12-06T02:44:40.848Z"
 }
