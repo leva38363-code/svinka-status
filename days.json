@@ -156,9 +156,9 @@
    "totalMs": 2332
   },
   "2026-12-07": {
-   "checks": 1,
-   "ok": 1,
-   "totalMs": 642
+   "checks": 2,
+   "ok": 2,
+   "totalMs": 1402
   }
  },
  "remote": {
@@ -318,9 +318,9 @@
    "totalMs": 348
   },
   "2026-12-07": {
-   "checks": 1,
-   "ok": 1,
-   "totalMs": 119
+   "checks": 2,
+   "ok": 2,
+   "totalMs": 219
   }
  }
 }
