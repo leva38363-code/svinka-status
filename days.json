@@ -221,7 +221,7 @@
    "totalMs": 3117
   },
   "2026-12-20": {
-   "checks": 1,
+   "checks": 2,
    "ok": 1,
    "totalMs": 555
   }
@@ -448,9 +448,9 @@
    "totalMs": 557
   },
   "2026-12-20": {
-   "checks": 1,
-   "ok": 1,
-   "totalMs": 224
+   "checks": 2,
+   "ok": 2,
+   "totalMs": 311
   }
  }
 }
