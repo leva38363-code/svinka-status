@@ -2,18 +2,18 @@
  "components": {
   "site": {
    "ok": false,
-   "status": 0,
-   "error": "timeout",
-   "ms": 15001,
+   "status": 525,
+   "error": null,
+   "ms": 348,
    "since": "2026-12-23T03:32:29.498Z"
   },
   "remote": {
    "ok": true,
    "status": 403,
    "error": null,
-   "ms": 94,
+   "ms": 102,
    "since": "2026-11-06T15:04:49.880Z"
   }
  },
- "updated": "2026-12-23T03:32:29.498Z"
+ "updated": "2026-12-23T10:51:02.861Z"
 }
