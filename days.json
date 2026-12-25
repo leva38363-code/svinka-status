@@ -249,6 +249,11 @@
    "checks": 4,
    "ok": 4,
    "totalMs": 3321
+  },
+  "2026-12-26": {
+   "checks": 1,
+   "ok": 1,
+   "totalMs": 552
   }
  },
  "remote": {
@@ -501,6 +506,11 @@
    "checks": 4,
    "ok": 4,
    "totalMs": 407
+  },
+  "2026-12-26": {
+   "checks": 1,
+   "ok": 1,
+   "totalMs": 89
   }
  }
 }
