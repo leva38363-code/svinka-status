@@ -286,9 +286,9 @@
    "totalMs": 1610
   },
   "2027-01-02": {
-   "checks": 2,
-   "ok": 2,
-   "totalMs": 1091
+   "checks": 3,
+   "ok": 3,
+   "totalMs": 1721
   }
  },
  "remote": {
@@ -578,9 +578,9 @@
    "totalMs": 293
   },
   "2027-01-02": {
-   "checks": 2,
-   "ok": 2,
-   "totalMs": 395
+   "checks": 3,
+   "ok": 3,
+   "totalMs": 638
   }
  }
 }
